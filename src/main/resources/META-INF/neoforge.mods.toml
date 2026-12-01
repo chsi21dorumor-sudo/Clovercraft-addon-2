@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mixins]]
+config="cloveraddon.mixins.json"
+
+[[mods]]
+modId="cloveraddon"
+version="0.1.0"
+displayName="Clover Craft Addon - New Grimoires"
+authors="Addon"
+description='''
+Adds three new grimoires to Clover Craft: Patri (Light Magic, Dark Elf, Blacklight),
+Solene (Sun and Moon Magic: Mana Zone, Solaris / Lunaris) and Magna Swing (Fire Magic,
+Soul Chain Deathmatch, Anti-Magic). Unofficial fan project. Black Clover belongs to Yuki Tabata / Shueisha.
+'''
+
+[[dependencies.cloveraddon]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.259,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cloveraddon]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.cloveraddon]]
+    modId="clovercraft"
+    type="required"
+    versionRange="[0.4.0,)"
+    ordering="AFTER"
+    side="BOTH"

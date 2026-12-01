@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.cloveraddon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CharacterTypeMixin",
+    "KitsMixin",
+    "ActionLibraryMixin",
+    "ActionEffectsMixin"
+  ],
+  "client": [
+    "AnimLibraryMixin",
+    "CharacterRendererMixin",
+    "MereoleonaFxMixin",
+    "ClientFxMixin",
+    "LichtFxMixin",
+    "HudThemeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
